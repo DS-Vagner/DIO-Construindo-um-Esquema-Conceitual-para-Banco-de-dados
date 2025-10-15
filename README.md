@@ -1,4 +1,4 @@
-# Modelagem de banco de dados relacional: modelagem lógica e física
+# Construindo um Esquema Conceitual para Banco De dados
 
 Identificando os tipos de modelagem de banco de dados; conhecendo as modelagens lógica e física; utilizando o Power Architect; criando tabelas, colunas e representações de cardinalidade no modelo físico; produzindo a representação das chaves primária e estrangeira; e desenvolvendo o processo de modelagem.
 
@@ -8,7 +8,6 @@ Identificando os tipos de modelagem de banco de dados; conhecendo as modelagens 
 4. [Tipos de dados, tabelas e colunas](#4-tipos-de-dados-tabelas-e-colunas)
 5. [Concluindo o projeto](#5-concluindo-o-projeto)
 
-Saiba mais sobre o curso [aqui](https://cursos.alura.com.br/course/modelagem-banco-dados-relacional-modelagem-logica-fisica) ou acompanhe minhas anotações abaixo. ⬇️
 
 ## 1. Tipos de modelagem
 
@@ -75,7 +74,6 @@ No `brModelo` a chave primária é visualizada na cor preta, enquanto a chave es
 
 A aula 6 do capítulo 2 do curso, reforça o entendimento de `cardinalidade` no relacionamento de atributos. Diz que atributos diretamente ligados a um relacionamento precisam ser movidos para uma das entidades, tornando-se atributos migrados.
 
-📝 Leia mais sobre [Atributos do Relacionamento](Para%20saber%20mais/Aula%202%20-%20Atividade%206%20Para%20saber%20mais_%20atributos%20do%20relacionamento.pdf).
 
 ### **Modelo de dados lógico do Clube do Livro:**
 
